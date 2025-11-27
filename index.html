@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QinPlay - 让音乐触手可及
+自动演奏新体验</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Microsoft YaHei', sans-serif;
+        }
+        body {
+            background-color: #f8f9ff;
+            color: #333;
+        }
+        /* 头部导航 */
+        .header {
+            background-color: #c3c8ff; /* 主体淡紫色 */
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(195, 200, 255, 0.5);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+        }
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 16px;
+        }
+        /* 主宣传区 */
+        .hero {
+            background-color: #c3c8ff;
+            padding: 80px 10%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: #fff;
+        }
+        .hero-text h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            max-width: 500px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #fff;
+            color: #c3c8ff;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .btn:hover {
+            background-color: #f0f2ff;
+            transform: translateY(-2px);
+        }
+        .hero-img {
+            width: 400px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        /* 功能区 */
+        .features {
+            padding: 80px 10%;
+            text-align: center;
+        }
+        .features h2 {
+            font-size: 32px;
+            color: #c3c8ff;
+            margin-bottom: 50px;
+        }
+        .feature-cards {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            width: 300px;
+            box-shadow: 0 4px 12px rgba(195, 200, 255, 0.2);
+            transition: all 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(195, 200, 255, 0.3);
+        }
+        .card i {
+            font-size: 40px;
+            color: #c3c8ff;
+            margin-bottom: 20px;
+        }
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        /* 下载区 */
+        .download {
+            background-color: #c3c8ff;
+            color: #fff;
+            padding: 60px 10%;
+            text-align: center;
+        }
+        .download h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+        .download-btn {
+            background-color: #fff;
+            color: #c3c8ff;
+            padding: 15px 40px;
+            font-size: 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+            display: inline-block;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <div class="header">
+        <div class="logo">QinPlay</div>
+        <div class="nav">
+            <a href="#features">功能介绍</a>
+            <a href="https://www.123865.com/s/9tgPjv-Y5f7d">立即下载</a>
+        </div>
+    </div>
+
+    <!-- 主宣传区 -->
+    <div class="hero">
+        <div class="hero-text">
+            <h1>QinPlay·让音乐触手可及
+              自动演奏新体验</h1>
+            <p>专为 Android 打造的高性能自动弹琴助手。无广告、低延迟、适配主流机型，让每一位玩家都能成为演奏家。</p>
+            <a href="https://www.123865.com/s/9tgPjv-Y5f7d" class="btn">免费体验</a>
+        </div>
+        <img src="app-demo.png" alt="QinPlay演示图" class="hero-img">
+    </div>
+
+    <!-- 功能区 -->
+    <div class="features" id="features">
+        <h2>核心功能</h2>
+        <div class="feature-cards">
+            <div class="card">
+                <<i class="fa-solid fa-mobile-screen-button"></</i>
+                <h3>智能识别 · 稳准快</h3>
+                <p>智能键位识别与快速校准，毫秒响应；自动跳过空白区间，演奏顺滑自然。</p>
+            </div>
+            <div class="card">
+                <<i class="fa-solid fa-pen-to-square"></</i>
+                <h3>双模式悬浮窗</h3>
+                <p>经典/横向两种布局，自由拖拽、透明度可调，一键收起展开，上手即用。</p>
+            </div>
+            <div class="card">
+                <<i class="fa-solid fa-bell"></</i>
+                <h3>乐谱管理 · 高效</h3>
+                <p>收藏与历史直达，兼容多种乐谱格式；持续更新曲库，练习更高效。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 下载区 -->
+    <div class="download" id="download">
+        <h2>立即下载QinPlay</h2>
+        <p>适配主流Android设备</p>
+        <a href="https://www.123865.com/s/9tgPjv-Y5f7d" class="download-btn">点击下载</a>
+    </div>
+</body>
+</html>
